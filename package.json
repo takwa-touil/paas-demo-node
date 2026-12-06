@@ -1,0 +1,10 @@
+{
+  "name": "paas-demo-node",
+  "version": "1.0.0",
+  "description": "Application de démonstration pour la plateforme PaaS",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "license": "MIT"
+}
